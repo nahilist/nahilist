@@ -27,7 +27,6 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 ### [Explore more projects on my GitHub →](https://github.com/nahilist)
 
 </div>
-
 ## 📊 GitHub Snapshot
 
 <div align="center">
