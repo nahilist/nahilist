@@ -15,7 +15,6 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 - ⚡ Fun fact: My GitHub activity usually spikes near project deadlines
 
 > “Learning is never cumulative; it is a movement of knowing which has no beginning and no end.” — Jiddu Krishnamurti
-
 ## 🚀 Featured Projects
 | Project | What It Does | Built With | Status |
 |:--|:--|:--|:--:|
