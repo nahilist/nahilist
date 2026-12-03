@@ -40,7 +40,6 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 ## 🕹️ Contribution Graph
 
 <div align="center">
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
