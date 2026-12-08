@@ -90,5 +90,4 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
   src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,20,12&height=120&section=footer"
   alt="Profile Footer"
 />
-
 </div>
