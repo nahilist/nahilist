@@ -83,6 +83,7 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 <br>
 ### 💡 Learning continuously. Building thoughtfully. Creating intelligent software.
 
+
 <img
   width="100%"
   src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,20,12&height=120&section=footer"
