@@ -49,8 +49,7 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
     srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
   <img
-    alt="Pac-Man Contribution Graph"
-    src="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
+    alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
 </picture>
 </div>
