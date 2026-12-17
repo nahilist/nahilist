@@ -28,7 +28,7 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/nahilist/nahilist/main/generated/github-streak.svg"
+ src="https://raw.githubusercontent.com/nahilist/nahilist/main/generated/github-streak.svg"
   alt="Himanshu GitHub Streak"
 />
 
