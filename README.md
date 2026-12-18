@@ -39,8 +39,7 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 <div align="center">
 <picture>
   <source
-    media="(prefers-color-scheme: dark)"
-   srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph-dark.svg"
+    media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph-dark.svg"
   >
   <source
     media="(prefers-color-scheme: light)"
