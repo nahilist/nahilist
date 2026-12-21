@@ -17,7 +17,9 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 ## 🚀 Featured Projects
 | Project | What It Does | Built With | Status |
 |:--|:--|:--|:--:|
-| 🔢 **Handwritten Digit Classifier** | Uses a convolutional neural network to classify handwritten digits from the MNIST dataset | Python, TensorFlow, Keras | ✅ Built |
+| 🔢 **Handwritten Digit Classifier** | Uses a convolutional neural network to classify handwritten digits from the MNIST dataset | Python, TensorFlow, Keras | ✅
+Built |
+
 | 📝 **AI Notes Summarizer** | Converts lengthy notes into concise, readable summaries using an LLM-powered workflow | LangChain, LLMs, Streamlit | ✅ Built |
 
 <div align="center">
@@ -37,14 +39,17 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 ## 🕹️ Contribution Graph
 
 <div align="center">
+ 
 <picture>
   <source
     media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph-dark.svg"
   >
+ 
   <source
     media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
+ 
   <img
     alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
@@ -65,7 +70,6 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 
 </div>
 ---
-
 ## 🤝 Let's Connect
 
 <div align="center">
