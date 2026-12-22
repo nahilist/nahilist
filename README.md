@@ -15,11 +15,11 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 
 > “Learning is never cumulative; it is a movement of knowing which has no beginning and no end.” — Jiddu Krishnamurti
 ## 🚀 Featured Projects
+
 | Project | What It Does | Built With | Status |
 |:--|:--|:--|:--:|
 | 🔢 **Handwritten Digit Classifier** | Uses a convolutional neural network to classify handwritten digits from the MNIST dataset | Python, TensorFlow, Keras | ✅
 Built |
-
 | 📝 **AI Notes Summarizer** | Converts lengthy notes into concise, readable summaries using an LLM-powered workflow | LangChain, LLMs, Streamlit | ✅ Built |
 
 <div align="center">
@@ -49,7 +49,6 @@ Built |
     media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
- 
   <img
     alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/nahilist/nahilist/output/pacman-contribution-graph.svg"
   >
