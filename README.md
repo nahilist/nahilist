@@ -57,15 +57,11 @@ Built |
 <br>
 
 <div align="center">
-
-<!-- 70 अभी का है + इसमें अपना पुराना 6 साल वाला टोटल व्यू जोड़ सकते हैं (जैसे 70 + पुराना डेटा) -->
 <img src="https://komarev.com/ghpvc/?username=nahilist&color=blue&style=for-the-badge&label=PROFILE+VIEWS&initial_value=70" alt="Profile Views" />
-
 <br><br>
-
 ![Followers](https://img.shields.io/github/followers/nahilist?label=Followers&style=for-the-badge&color=7C3AED&logo=github)
-
 </div>
+
 ---
 ## 🤝 Let's Connect
 
@@ -78,6 +74,7 @@ Built |
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nahilist)
 
 <br>
+
 ### 💡 Learning continuously. Building thoughtfully. Creating intelligent software.
 
 <img
