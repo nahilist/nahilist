@@ -12,7 +12,6 @@ I enjoy working at the intersection of **Machine Learning and Frontend Technolog
 - 🤝 Open to **internships, collaborations, research projects, and open-source contributions**
 - 💬 Ask me about **Python, Machine Learning, and Frontend Technologies**
 - ⚡ Fun fact: My GitHub activity usually spikes near project deadlines
-
 > “Learning is never cumulative; it is a movement of knowing which has no beginning and no end.” — Jiddu Krishnamurti
 ## 🚀 Featured Projects
 
