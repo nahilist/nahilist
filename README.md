@@ -22,7 +22,9 @@ Built |
 | 📝 **AI Notes Summarizer** | Converts lengthy notes into concise, readable summaries using an LLM-powered workflow | LangChain, LLMs, Streamlit | ✅ Built |
 
 <div align="center">
+ 
 ### [Explore more projects on my GitHub →](https://github.com/nahilist)
+
 </div>
 ## 📊 GitHub Snapshot
 
